@@ -1,0 +1,43 @@
+/* public/styles.css */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+  }
+  
+  #header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  #results {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Estilos para resultados de pesquisa */
+  .result {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+  }
+  
+  .result h2 {
+    font-size: 18px;
+    color: #333;
+  }
+  /* Altere a cor do botão de pesquisa */
+  
+#qdClwb {
+    background-color: black; /* Cor de fundo preta */
+    color: white; /* Cor do texto branca */
+    /* Outros estilos personalizados que você desejar */
+  }
+  
+  /* Outros estilos personalizados que você desejar */
+
+  
